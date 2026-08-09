@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-08T17:04:24Z",
+  "title": "Design System: RAW",
+  "extensions": {
+    "colorMeta": {
+      "primary-amber": {
+        "role": "primary",
+        "displayName": "Datum Amber",
+        "canonical": "oklch(66.8% 0.124 66.8)",
+        "tonalRamp": ["oklch(15% 0.124 66.8)", "oklch(26% 0.124 66.8)", "oklch(38% 0.124 66.8)", "oklch(50% 0.124 66.8)", "oklch(62% 0.124 66.8)", "oklch(74% 0.124 66.8)", "oklch(86% 0.124 66.8)", "oklch(95% 0.124 66.8)"]
+      },
+      "yard-ground": {
+        "role": "neutral",
+        "displayName": "Yard Ground",
+        "canonical": "oklch(16.2% 0.004 128.8)",
+        "tonalRamp": ["oklch(15% 0.004 128.8)", "oklch(26% 0.004 128.8)", "oklch(38% 0.004 128.8)", "oklch(50% 0.004 128.8)", "oklch(62% 0.004 128.8)", "oklch(74% 0.004 128.8)", "oklch(86% 0.004 128.8)", "oklch(95% 0.004 128.8)"]
+      },
+      "stage-black": {
+        "role": "neutral",
+        "displayName": "Material Bed",
+        "canonical": "oklch(14.3% 0.005 128.2)",
+        "tonalRamp": ["oklch(15% 0.005 128.2)", "oklch(26% 0.005 128.2)", "oklch(38% 0.005 128.2)", "oklch(50% 0.005 128.2)", "oklch(62% 0.005 128.2)", "oklch(74% 0.005 128.2)", "oklch(86% 0.005 128.2)", "oklch(95% 0.005 128.2)"]
+      },
+      "void": {
+        "role": "neutral",
+        "displayName": "Deep Void",
+        "canonical": "oklch(18.0% 0.004 128.7)",
+        "tonalRamp": ["oklch(15% 0.004 128.7)", "oklch(26% 0.004 128.7)", "oklch(38% 0.004 128.7)", "oklch(50% 0.004 128.7)", "oklch(62% 0.004 128.7)", "oklch(74% 0.004 128.7)", "oklch(86% 0.004 128.7)", "oklch(95% 0.004 128.7)"]
+      },
+      "void-soft": {
+        "role": "neutral",
+        "displayName": "Soft Void",
+        "canonical": "oklch(21.2% 0.004 128.7)",
+        "tonalRamp": ["oklch(15% 0.004 128.7)", "oklch(26% 0.004 128.7)", "oklch(38% 0.004 128.7)", "oklch(50% 0.004 128.7)", "oklch(62% 0.004 128.7)", "oklch(74% 0.004 128.7)", "oklch(86% 0.004 128.7)", "oklch(95% 0.004 128.7)"]
+      },
+      "formwork-face": {
+        "role": "neutral",
+        "displayName": "Blackened Formwork",
+        "canonical": "oklch(29.8% 0.008 128.7)",
+        "tonalRamp": ["oklch(15% 0.008 128.7)", "oklch(26% 0.008 128.7)", "oklch(38% 0.008 128.7)", "oklch(50% 0.008 128.7)", "oklch(62% 0.008 128.7)", "oklch(74% 0.008 128.7)", "oklch(86% 0.008 128.7)", "oklch(95% 0.008 128.7)"]
+      },
+      "formwork-edge": {
+        "role": "neutral",
+        "displayName": "Formwork Edge",
+        "canonical": "oklch(34.5% 0.009 124.7)",
+        "tonalRamp": ["oklch(15% 0.009 124.7)", "oklch(26% 0.009 124.7)", "oklch(38% 0.009 124.7)", "oklch(50% 0.009 124.7)", "oklch(62% 0.009 124.7)", "oklch(74% 0.009 124.7)", "oklch(86% 0.009 124.7)", "oklch(95% 0.009 124.7)"]
+      },
+      "mineral": {
+        "role": "neutral",
+        "displayName": "Mineral Face",
+        "canonical": "oklch(85.6% 0.010 100.0)",
+        "tonalRamp": ["oklch(15% 0.010 100)", "oklch(26% 0.010 100)", "oklch(38% 0.010 100)", "oklch(50% 0.010 100)", "oklch(62% 0.010 100)", "oklch(74% 0.010 100)", "oklch(86% 0.010 100)", "oklch(95% 0.010 100)"]
+      },
+      "dust": {
+        "role": "neutral",
+        "displayName": "Concrete Dust",
+        "canonical": "oklch(67.5% 0.012 100.9)",
+        "tonalRamp": ["oklch(15% 0.012 100.9)", "oklch(26% 0.012 100.9)", "oklch(38% 0.012 100.9)", "oklch(50% 0.012 100.9)", "oklch(62% 0.012 100.9)", "oklch(74% 0.012 100.9)", "oklch(86% 0.012 100.9)", "oklch(95% 0.012 100.9)"]
+      },
+      "ash": {
+        "role": "neutral",
+        "displayName": "Aggregate Ash",
+        "canonical": "oklch(51.1% 0.009 114.4)",
+        "tonalRamp": ["oklch(15% 0.009 114.4)", "oklch(26% 0.009 114.4)", "oklch(38% 0.009 114.4)", "oklch(50% 0.009 114.4)", "oklch(62% 0.009 114.4)", "oklch(74% 0.009 114.4)", "oklch(86% 0.009 114.4)", "oklch(95% 0.009 114.4)"]
+      },
+      "steel": {
+        "role": "neutral",
+        "displayName": "Reinforcement Steel",
+        "canonical": "oklch(33.7% 0.007 128.7)",
+        "tonalRamp": ["oklch(15% 0.007 128.7)", "oklch(26% 0.007 128.7)", "oklch(38% 0.007 128.7)", "oklch(50% 0.007 128.7)", "oklch(62% 0.007 128.7)", "oklch(74% 0.007 128.7)", "oklch(86% 0.007 128.7)", "oklch(95% 0.007 128.7)"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "oklch(92.1% 0.011 95.2)",
+        "tonalRamp": ["oklch(15% 0.011 95.2)", "oklch(26% 0.011 95.2)", "oklch(38% 0.011 95.2)", "oklch(50% 0.011 95.2)", "oklch(62% 0.011 95.2)", "oklch(74% 0.011 95.2)", "oklch(86% 0.011 95.2)", "oklch(95% 0.011 95.2)"]
+      }
+    },
+    "typographyMeta": {
+      "kinetic-display": { "displayName": "Kinetic Display", "purpose": "Russian-first declaration mounted to the first shutter lane." },
+      "section-headline": { "displayName": "Section Headline", "purpose": "Studio declarations and material statements." },
+      "closing-display": { "displayName": "Closing Display", "purpose": "Oversized project-enquiry close with a Russian-specific range." },
+      "body-reading": { "displayName": "Reading Body", "purpose": "Large editorial studio narrative." },
+      "body-support": { "displayName": "Supporting Body", "purpose": "Lane statements, introductions and dialog notes." },
+      "utility": { "displayName": "Utility Label", "purpose": "Navigation, specimen IDs, controls, the datum and field labels." }
+    },
+    "shadows": [
+      { "name": "central-cast", "value": "drop-shadow(25px 24px 18px rgba(0,0,0,.6))", "purpose": "Grounds the transparent light inside the first shutter lane." },
+      { "name": "datum-glow", "value": "0 0 18px rgba(197,124,49,.3)", "purpose": "Keeps the fixed two-pixel project line visible across changing lane values." },
+      { "name": "datum-pulse", "value": "0 0 30px rgba(197,124,49,.52)", "purpose": "Brief selection confirmation paired with the rotating datum marker." },
+      { "name": "dialog-backdrop", "value": "rgba(4,5,4,.88)", "purpose": "Isolates work detail without adding panel elevation." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "Physical deceleration for shutters, reveals and image movement." },
+      { "name": "lane-travel", "value": "1150ms cubic-bezier(.16, 1, .3, 1)", "purpose": "Shared transform transition for all three shutter lanes." },
+      { "name": "selection-step", "value": "54px", "purpose": "Base drift change for each selected work before lane multipliers are applied." },
+      { "name": "pointer-drift", "value": "34px", "purpose": "Maximum reversible desktop drift added from pointer position." },
+      { "name": "lane-multipliers", "value": "-1 / 1.35 / -0.65", "purpose": "Opposing rates that create depth around the stationary datum." },
+      { "name": "entry-parting", "value": "-3vw / +4vw / -2vw", "purpose": "Initial opposing displacement that opens the yard." },
+      { "name": "datum-confirm", "value": "900ms cubic-bezier(.16, 1, .3, 1)", "purpose": "Rotates and enlarges the datum marker when selection changes." },
+      { "name": "content-reveal", "value": "opacity 1000ms, transform 1200ms cubic-bezier(.16, 1, .3, 1)", "purpose": "Settles studio and enquiry content upward into view." },
+      { "name": "image-reveal", "value": "1500ms cubic-bezier(.16, 1, .3, 1)", "purpose": "Returns process photography from a restrained scale and vertical offset." },
+      { "name": "reduced-motion", "value": "0.01ms", "purpose": "Collapses all transitions and animations when reduced motion is requested." }
+    ],
+    "breakpoints": [
+      { "name": "compact", "value": "840px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Yard Action",
+      "kind": "button",
+      "refersTo": "yard-action",
+      "description": "Fixed lower-right route from the kinetic yard into the project enquiry.",
+      "html": "<a class=\"ds-yard-action\" href=\"#\"><span>ОБСУДИТЬ ПРОЕКТ</span><svg viewBox=\"0 0 36 20\" aria-hidden=\"true\"><path d=\"M1 10h32M25 2l8 8-8 8\" /></svg></a>",
+      "css": ".ds-yard-action { display: inline-flex; gap: 18px; align-items: center; color: var(--amber, #c78435); font: 10px 'IBM Plex Mono', monospace; letter-spacing: .09em; text-transform: uppercase; text-decoration: none; } .ds-yard-action svg { width: 28px; fill: none; stroke: currentColor; stroke-width: 1; } .ds-yard-action:hover { color: #e1a75f; } .ds-yard-action:focus-visible { outline: 1px solid var(--amber, #c78435); outline-offset: 5px; } .ds-yard-action:active { transform: translateX(1px); }"
+    },
+    {
+      "name": "Fixed Datum",
+      "kind": "custom",
+      "description": "Stationary amber project axis that maintains orientation while formwork lanes move.",
+      "html": "<div class=\"ds-datum\" aria-hidden=\"true\"><span>ОБСУДИТЬ ПРОЕКТ</span></div>",
+      "css": ".ds-datum { position: relative; width: 2px; height: 300px; background: var(--amber, #c78435); box-shadow: 0 0 18px rgba(197,124,49,.3); } .ds-datum::before { content: ''; position: absolute; top: 0; left: -5px; width: 12px; height: 12px; border: 1px solid var(--amber, #c78435); transform: rotate(45deg); } .ds-datum span { position: absolute; top: 45%; left: 10px; color: var(--amber, #c78435); font: 10px 'IBM Plex Mono', monospace; letter-spacing: .09em; text-transform: uppercase; writing-mode: vertical-rl; } .ds-datum:hover { box-shadow: 0 0 30px rgba(197,124,49,.52); }"
+    },
+    {
+      "name": "Yard Step Controls",
+      "kind": "nav",
+      "refersTo": "yard-control",
+      "description": "Previous, current specimen and next controls for the shared lane drift.",
+      "html": "<div class=\"ds-yard-controls\"><button type=\"button\" aria-label=\"Предыдущая работа\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M19 12H5m6-6-6 6 6 6\" /></svg></button><span>013</span><button type=\"button\" aria-label=\"Следующая работа\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\" /></svg></button></div>",
+      "css": ".ds-yard-controls { display: flex; align-items: center; gap: 15px; color: var(--mineral, #d1d0c9); font: 9px 'IBM Plex Mono', monospace; } .ds-yard-controls button { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 0; color: inherit; background: transparent; cursor: pointer; } .ds-yard-controls svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 1; } .ds-yard-controls span, .ds-yard-controls button:hover { color: var(--amber, #c78435); } .ds-yard-controls button:focus-visible { outline: 1px solid var(--amber, #c78435); outline-offset: 5px; } .ds-yard-controls button:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Shutter Work",
+      "kind": "custom",
+      "refersTo": "yard-work",
+      "description": "Hard-cropped work embedded directly in a blackened formwork lane.",
+      "html": "<button class=\"ds-shutter-work\" type=\"button\" aria-label=\"Открыть образец 014\"><span class=\"ds-shutter-image\" aria-hidden=\"true\"></span><b>014</b></button>",
+      "css": ".ds-shutter-work { position: relative; width: min(520px, 72vw); height: 190px; padding: 0; overflow: hidden; border: 0; border-radius: 0; background: transparent; cursor: zoom-in; } .ds-shutter-image { display: block; width: 100%; height: 100%; background: linear-gradient(7deg, #11120f 0 32%, #55564f 33% 46%, #242622 47% 100%); transition: transform 1.1s cubic-bezier(.16,1,.3,1), filter .7s ease; } .ds-shutter-work b { position: absolute; left: 10px; bottom: 9px; color: var(--amber, #c78435); font: 9px 'IBM Plex Mono', monospace; } .ds-shutter-work:hover .ds-shutter-image { transform: scale(1.035); filter: brightness(1.08); } .ds-shutter-work:focus-visible { outline: 1px solid var(--amber, #c78435); outline-offset: 5px; }"
+    },
+    {
+      "name": "Language Control",
+      "kind": "nav",
+      "refersTo": "language-control",
+      "description": "Russian-first three-language selector with persisted amber active state.",
+      "html": "<div class=\"ds-languages\" aria-label=\"Язык\"><button type=\"button\" class=\"ds-is-active\" aria-pressed=\"true\">RU</button><span>/</span><button type=\"button\">UZ</button><span>/</span><button type=\"button\">EN</button></div>",
+      "css": ".ds-languages { display: flex; gap: 10px; align-items: center; color: var(--mineral, #d1d0c9); font: 11px 'IBM Plex Mono', monospace; letter-spacing: .07em; text-transform: uppercase; } .ds-languages button { padding: 6px 0; border: 0; border-radius: 0; color: inherit; background: none; font: inherit; letter-spacing: inherit; cursor: pointer; opacity: .55; transition: color .2s ease, opacity .2s ease; } .ds-languages button:hover, .ds-languages button.ds-is-active { color: var(--amber, #c78435); opacity: 1; } .ds-languages button:focus-visible { outline: 1px solid var(--amber, #c78435); outline-offset: 5px; } .ds-languages span { color: var(--ash, #666761); }"
+    },
+    {
+      "name": "Specimen Index Item",
+      "kind": "custom",
+      "description": "Direct work selector shown in the lower shutter lane on desktop.",
+      "html": "<button class=\"ds-index-item ds-is-active\" type=\"button\" aria-current=\"true\"><span class=\"ds-index-image\" aria-hidden=\"true\"></span><span>013</span></button>",
+      "css": ".ds-index-item { width: 46px; padding: 0 0 18px; border: 0; border-radius: 0; color: var(--mineral, #d1d0c9); background: none; font: 8px 'IBM Plex Mono', monospace; cursor: pointer; opacity: .48; transition: opacity .25s ease, color .25s ease; } .ds-index-image { display: block; width: 46px; height: 50px; margin-bottom: 5px; border: 1px solid transparent; background: linear-gradient(112deg, #171816, #666761 52%, #242521); filter: grayscale(1); } .ds-index-item:hover { opacity: .8; } .ds-index-item.ds-is-active { color: var(--amber, #c78435); opacity: 1; } .ds-index-item.ds-is-active .ds-index-image { border-color: currentColor; filter: none; } .ds-index-item:focus-visible { outline: 1px solid var(--amber, #c78435); outline-offset: 5px; }"
+    },
+    {
+      "name": "Enquiry Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Border-light transparent field for the multilingual project enquiry.",
+      "html": "<label class=\"ds-field\"><span>ЭЛ. ПОЧТА</span><input type=\"email\" value=\"studio@example.com\" /></label>",
+      "css": ".ds-field { position: relative; display: block; width: min(420px, 100%); padding-top: 23px; color: var(--dust, #98978f); font: 9px 'IBM Plex Mono', monospace; letter-spacing: .1em; text-transform: uppercase; } .ds-field > span { position: absolute; top: 0; left: 0; } .ds-field input { width: 100%; padding: 14px 0; border: 0; border-bottom: 1px solid var(--ash, #666761); border-radius: 0; outline: none; color: var(--paper, #e7e5dd); background: transparent; font: 22px 'Archivo Variable', sans-serif; transition: border-color .2s ease; } .ds-field input:hover { border-color: var(--dust, #98978f); } .ds-field input:focus { border-color: var(--amber, #c78435); } .ds-field input:focus-visible { outline: 1px solid var(--amber, #c78435); outline-offset: 5px; }"
+    },
+    {
+      "name": "Submit Action",
+      "kind": "button",
+      "refersTo": "submit-action",
+      "description": "Unboxed amber form action with a structural lower rule.",
+      "html": "<button class=\"ds-send-action\" type=\"button\"><span>СКОПИРОВАТЬ И ОТКРЫТЬ INSTAGRAM</span><svg viewBox=\"0 0 36 20\" aria-hidden=\"true\"><path d=\"M1 10h32M25 2l8 8-8 8\" /></svg></button>",
+      "css": ".ds-send-action { display: inline-flex; gap: 28px; align-items: center; padding: 13px 0; border: 0; border-bottom: 1px solid var(--amber, #c78435); border-radius: 0; color: var(--amber, #c78435); background: none; font: 11px 'IBM Plex Mono', monospace; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; } .ds-send-action svg { width: 24px; fill: none; stroke: currentColor; stroke-width: 1.25; } .ds-send-action:hover { color: #e1a75f; } .ds-send-action:focus-visible { outline: 1px solid var(--amber, #c78435); outline-offset: 5px; } .ds-send-action:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Work Detail Dialog",
+      "kind": "custom",
+      "refersTo": "dialog",
+      "description": "Square steel-edged inspection overlay with image-led 68/32 composition.",
+      "html": "<section class=\"ds-dialog\" role=\"dialog\" aria-label=\"Детали работы\"><div class=\"ds-dialog-media\" aria-hidden=\"true\"></div><div class=\"ds-dialog-caption\"><span>013</span><h2>ОБРАЗЕЦ 013</h2><p>Исследование объекта. Название, размеры и доступность уточняются у студии.</p></div><button class=\"ds-dialog-close\" type=\"button\" aria-label=\"Закрыть подробности\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 5l14 14M19 5 5 19\" /></svg></button></section>",
+      "css": ".ds-dialog { position: relative; display: flex; width: min(760px, calc(100vw - 48px)); min-height: 420px; overflow: hidden; border: 1px solid var(--steel, #363834); border-radius: 0; color: var(--mineral, #d1d0c9); background: var(--void, #111210); } .ds-dialog-media { width: 68%; min-height: 420px; background: linear-gradient(100deg, #0e0f0d 0 45%, #2c2e2a 45% 100%); } .ds-dialog-caption { align-self: flex-end; width: 32%; padding: 40px; } .ds-dialog-caption > span { color: var(--amber, #c78435); font: 10px 'IBM Plex Mono', monospace; } .ds-dialog-caption h2 { margin: 16px 0 28px; font: 600 34px 'Barlow Condensed', 'Roboto Condensed', sans-serif; text-transform: uppercase; } .ds-dialog-caption p { color: var(--dust, #98978f); font: 14px/1.5 'Archivo Variable', sans-serif; } .ds-dialog-close { position: absolute; top: 18px; right: 18px; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid var(--ash, #666761); border-radius: 0; color: inherit; background: var(--void, #111210); cursor: pointer; } .ds-dialog-close svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 1; } .ds-dialog-close:hover { color: var(--amber, #c78435); border-color: currentColor; } .ds-dialog-close:focus-visible { outline: 1px solid var(--amber, #c78435); outline-offset: 5px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Kinetic Formwork",
+    "overview": "RAW is a fabrication yard in motion. Blackened casting shutters, mineral faces and concrete objects move laterally under pressure, while one stationary amber datum preserves orientation. The system treats reveal as a physical act: planes clamp, drift and pull apart to expose fracture, reinforcement, light and the next action.\n\nThe approved signature expression is Shutter Yard—three offset horizontal lanes moving at different rates around a central light, bench and material details. Its energy remains structural rather than cinematic: motion is short, reversible and directly tied to selection or pointer position. Russian is the default reading state; Uzbek and English preserve the same hierarchy and interaction model.",
+    "keyCharacteristics": [
+      "Three stacked formwork lanes with different speeds, depths and crop scales.",
+      "One fixed vertical amber datum that aligns work selection with project action.",
+      "Russian-first condensed declarations with an explicit Cyrillic fallback.",
+      "Real object photography and a full-stage material texture embedded directly into blackened fabrication planes.",
+      "Square, unboxed controls and hard one-pixel or plate-thick structural edges.",
+      "Fast reversible motion with keyboard, swipe and reduced-motion equivalents."
+    ],
+    "rules": [
+      { "name": "The Fixed Datum Rule", "body": "Amber stays stationary while the yard moves; use it for orientation, selection and project action, never as broad decoration.", "section": "colors" },
+      { "name": "The Black-on-Black Rule", "body": "Separate lanes through slight value changes, plate edges and real image contrast rather than unrelated hues.", "section": "colors" },
+      { "name": "The Material Lead Rule", "body": "Interface color supports the concrete, steel, plants and internal illumination in the photographs and never competes with them.", "section": "colors" },
+      { "name": "The Russian-First Measure Rule", "body": "Resolve Russian line breaks and width first; Uzbek and English may reflow without changing the hierarchy or replacing the condensed voice.", "section": "typography" },
+      { "name": "The Three Registers Rule", "body": "Barlow Condensed declares, Archivo explains and IBM Plex Mono operates; do not swap their jobs.", "section": "typography" },
+      { "name": "The Condensed Cyrillic Rule", "body": "Keep Roboto Condensed immediately after Barlow Condensed so Cyrillic inherits the intended narrow silhouette.", "section": "typography" },
+      { "name": "The Stationary Axis Rule", "body": "Preserve one fixed datum across motion; never let every layer drift at once without an orientation anchor.", "section": "layout" },
+      { "name": "The Overrun Rule", "body": "Moving planes extend beyond the viewport so kinetic travel reads as continuous formwork, not a carousel exposing its container.", "section": "layout" },
+      { "name": "The Stable Landing Rule", "body": "After the kinetic opening, return to calm editorial grids so visitors can read, inspect process and complete an enquiry without continued spatial disruption.", "section": "layout" },
+      { "name": "The Structural Depth Rule", "body": "Build depth from overlap, relative motion, plate edges and photography; shadows only reinforce a physical object or fixed light source.", "section": "elevation" },
+      { "name": "The Struck Edge Rule", "body": "Corners stay square and boundaries read as shutter seams, ledges or cut faces; pills, rounded cards and soft capsules do not belong.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do keep the amber datum fixed while shutter lanes move around it.",
+      "Do derive motion from selection, pointer position, swipe or entry state and keep every transition reversible.",
+      "Do preserve Russian as the default and the Barlow Condensed → Roboto Condensed Cyrillic fallback.",
+      "Do use the real yard texture, object photography, hard crops, plate edges and near-black value shifts to make the stage feel physical.",
+      "Do retain arrow-key, button and swipe paths alongside pointer-responsive motion.",
+      "Do settle into stable editorial grids after the kinetic opening.",
+      "Do collapse nonessential drift and reveals when reduced motion is requested."
+    ],
+    "donts": [
+      "Don't turn Shutter Yard into a conventional carousel with a visible track or centered card stack.",
+      "Don't move the amber datum with the lanes or repeat amber across large surfaces.",
+      "Don't use slow cinematic curtains, perpetual animation or motion detached from visitor input.",
+      "Don't add rounded cards, pill controls, soft dashboard shadows or glass effects.",
+      "Don't use IBM Plex Mono for narrative paragraphs or Archivo for condensed declarations.",
+      "Don't remove Russian-first line-length testing when adding or revising copy.",
+      "Don't let the fabrication metaphor overpower the actual objects or the route to a project enquiry."
+    ]
+  }
+}

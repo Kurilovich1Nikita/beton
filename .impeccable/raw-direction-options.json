@@ -1,0 +1,76 @@
+{
+  "title": "Choose RAW’s visual world",
+  "question": "Choose the world that should carry RAW’s portfolio, or ask for a fresh roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Fracture Atlas",
+      "kicker": "PROPOSED DIRECTION",
+      "lineage": "material failure atlases, concrete core samples, laboratory light tables",
+      "thesis": "Every object is read through the exact place where controlled geometry gives way to rupture.",
+      "palette": ["#171715", "#D2D0C8", "#8A8A84", "#C68037"],
+      "materials": ["raking light", "graphite specimen marks", "exposed aggregate", "oxidized steel"],
+      "viewport": "A monumental fracture detail divides the screen; RAW sits like a specimen mark while a narrow amber-lit seam becomes the path into the work.",
+      "risk": "It requires disciplined copy and exceptional image crops; excess technical labeling would make the studio feel academic.",
+      "sketch": ".impeccable/sketches/fracture-atlas.webp"
+    },
+    {
+      "id": "challenger-film",
+      "label": "Processed Matter",
+      "kicker": "ALTERNATE",
+      "lineage": "hand-processed 16mm film strips and contact printing",
+      "thesis": "RAW’s making process unfolds as a physical strip of exposures, burns, scratches, and finished forms.",
+      "palette": ["#0A0A09", "#B9B7AE", "#D66D2E", "#6B4934"],
+      "materials": ["silver emulsion", "film grain", "light leaks", "edge codes"],
+      "viewport": "A horizontal sequence of concrete details advances like projected frames, with one warm flare exposing the active work.",
+      "risk": "Audience identification is strong and cinematic, but the film metaphor can compete with the sculpture if artifacts become decorative.",
+      "case": "Strong identification, moderate clarity: it translates RAW’s dramatic photography beautifully but says less about concrete’s structural logic.",
+      "sketch": ".impeccable/sketches/processed-matter.webp",
+      "hero": "https://impeccable.style/worlds/cards/cinema-cinematography-editing-hand-processed-film-bloom-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/cinema-cinematography-editing-hand-processed-film-bloom.webp"
+    },
+    {
+      "id": "challenger-instructions",
+      "label": "Assembly No. RAW",
+      "kicker": "ALTERNATE",
+      "lineage": "numbered exploded build instructions and one-to-one part callouts",
+      "thesis": "The portfolio becomes a word-light sequence showing how mass, reinforcement, void, light, and life assemble.",
+      "palette": ["#9FC5D5", "#171717", "#B54131", "#E1C34A"],
+      "materials": ["sky-blue stock", "black keylines", "numbered parts", "stud grid"],
+      "viewport": "An exploded concrete lamp hangs in diagrammatic space while numbered parts click into a finished object as the visitor enters.",
+      "risk": "Product clarity is excellent, but the playful instructional language may undercut the gravity and collectible character of the work.",
+      "case": "High clarity, weaker identification: the construction logic is legible, yet the toy association fights RAW’s material seriousness.",
+      "sketch": ".impeccable/sketches/assembly-raw.webp",
+      "hero": "https://impeccable.style/worlds/cards/games-toys-physics-play-brick-build-instructions-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/games-toys-physics-play-brick-build-instructions.webp"
+    },
+    {
+      "id": "challenger-collider",
+      "label": "Impact Event",
+      "kicker": "ALTERNATE",
+      "lineage": "particle-detector event displays and reconstructed collision tracks",
+      "thesis": "Each work is an impact event whose force lines reveal reinforcement, fracture, illumination, and negative space.",
+      "palette": ["#080A0D", "#607A8B", "#F1D347", "#D44D3E"],
+      "materials": ["near-black field", "signal tracks", "detector rings", "energy bars"],
+      "viewport": "A concrete object sits at the collision center while fine tracks radiate toward its materials, details, and project enquiry.",
+      "risk": "It creates memorable interaction, but a scientific-data reading could obscure the studio’s tactile and spatial warmth.",
+      "case": "Moderate identification and clarity: fracture maps naturally to impact, though the laboratory interface risks making the work feel digital.",
+      "sketch": ".impeccable/sketches/impact-event.webp",
+      "hero": "https://impeccable.style/worlds/cards/scientific-notation-particle-detector-event-display-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/scientific-notation-particle-detector-event-display.webp"
+    }
+  ],
+  "reroll": true,
+  "canon": true,
+  "canonCard": {
+    "label": "Gallery Standard",
+    "lineage": "minimal contemporary art and collectible-design portfolios",
+    "thesis": "Large photographs, quiet typography, an orderly work grid, studio note, and contact footer—executed with restraint.",
+    "palette": ["#F2F0EA", "#181817", "#8C8B86"],
+    "materials": ["matte paper white", "hairline rules", "full-bleed photography"],
+    "viewport": "One full-height object photograph, a compact RAW wordmark, language switcher, and a direct View Work cue.",
+    "risk": "Elegant and clear, but it gives away the opportunity to make RAW’s fracture language unforgettable.",
+    "sketch": ".impeccable/sketches/gallery-standard.webp"
+  },
+  "steer": true
+}

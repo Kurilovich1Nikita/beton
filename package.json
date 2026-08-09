@@ -1,0 +1,19 @@
+{
+  "name": "raw-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/check": "latest",
+    "@fontsource-variable/archivo": "latest",
+    "@fontsource/barlow-condensed": "latest",
+    "@fontsource/roboto-condensed": "latest",
+    "@fontsource/ibm-plex-mono": "latest",
+    "astro": "latest",
+    "typescript": "latest"
+  }
+}

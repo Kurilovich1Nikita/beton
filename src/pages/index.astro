@@ -1,0 +1,307 @@
+---
+import '@fontsource-variable/archivo';
+import '@fontsource/barlow-condensed/500.css';
+import '@fontsource/barlow-condensed/600.css';
+import '@fontsource/roboto-condensed/cyrillic-500.css';
+import '@fontsource/roboto-condensed/cyrillic-600.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '../styles/global.css';
+
+const works = [
+  { id: '010', key: 'fracture', image: '/images/fracture-detail.webp', alt: 'Close view of fractured concrete and exposed reinforcement' },
+  { id: '011', key: 'living', image: '/images/living-cast.webp', alt: 'Aloe growing from a square cast-concrete planter' },
+  { id: '012', key: 'surface', image: '/images/surface-study.webp', alt: 'Close view of aggregate and a steel bar crossing fractured concrete' },
+  { id: '013', key: 'light', image: '/images/rupture-light-cutout.png', full: '/images/rupture-light.webp', alt: 'Tall fractured concrete light with a warm illuminated cavity' },
+  { id: '014', key: 'load', image: '/images/load-study.webp', alt: 'Concrete bench with its broken edge and reinforcement exposed' },
+  { id: '015', key: 'vessel', image: '/images/vessel.webp', alt: 'Cylindrical concrete vessel holding pale flowers' },
+];
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="RAW is a Tashkent studio exploring concrete through structure, fracture, light and living form." />
+    <meta name="theme-color" content="#111210" />
+    <title>RAW — Concrete object studio, Tashkent</title>
+  </head>
+  <body>
+    <!--
+    THESIS: RAW is a moving fabrication yard; stacked shutters carry the work while one amber datum keeps orientation.
+    OWN-WORLD: Blackened formwork lanes, mineral casts, clamp scars, deep void, condensed Cyrillic, and one fixed amber project line.
+    STORY: Russian-first lanes reveal objects at different speeds, settle into the studio process, then align at the project enquiry.
+    FIRST VIEWPORT: Three offset horizontal shutters move around a central light and bench; Russian statement left, fixed amber action at 70%.
+    FORM: Shutter Yard, selected composition; seed 80435a0d.
+    FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
+    -->
+    <a class="skip-link" href="#work" data-copy="skip">Skip to work</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="RAW home">RAW</a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#work" data-copy="navWork">Work</a>
+        <a href="#studio" data-copy="navStudio">Studio</a>
+        <a href="#contact" data-copy="navContact">Contact</a>
+      </nav>
+      <div class="languages" aria-label="Language">
+        <button type="button" class="is-active" data-lang="ru" lang="ru" aria-pressed="true">RU</button><span>/</span>
+        <button type="button" data-lang="uz" lang="uz">UZ</button><span>/</span>
+        <button type="button" data-lang="en" lang="en">EN</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="yard" id="work" aria-labelledby="work-title">
+        <h1 id="work-title" class="sr-only" data-copy="railTitle">Работы RAW</h1>
+        <div class="yard-stage" tabindex="0" aria-label="Selected works" data-copy-aria="worksAria">
+          <div class="yard-lane lane-one" data-speed="-1">
+            <div class="lane-copy"><strong data-copy="headline">Бетон<br />показывает силу.</strong><span data-copy="intro">RAW исследует давление, напряжение, раскол и свет.</span></div>
+            <button type="button" class="yard-work work-open" data-index="3"><img src="/images/rupture-light-cutout.png" data-full="/images/rupture-light.webp" alt={works[3].alt} /><span>013</span></button>
+            <div class="form-edge" aria-hidden="true"></div>
+          </div>
+          <div class="yard-lane lane-two" data-speed="1.35">
+            <button type="button" class="yard-work work-open wide" data-index="4"><img src="/images/load-study.webp" alt={works[4].alt} /><span>014</span></button>
+            <button type="button" class="yard-work work-open detail" data-index="2"><img src="/images/surface-study.webp" alt={works[2].alt} /><span>012</span></button>
+          </div>
+          <div class="yard-lane lane-three" data-speed="-.65">
+            <p data-copy="bioOne">RAW — ташкентская студия на границе предмета, скульптуры и архитектуры.</p>
+            <div class="yard-thumbs">
+              {works.map((work, index) => <button type="button" class="index-item" data-go={index}><img src={work.image} alt="" /><span>{work.id}</span></button>)}
+            </div>
+          </div>
+          <div class="yard-datum" aria-hidden="true"><span data-copy="projectAction">Обсудить проект</span></div>
+          <a class="yard-action" href="#contact"><span data-copy="projectAction">Обсудить проект</span><svg viewBox="0 0 36 20" aria-hidden="true"><path d="M1 10h32M25 2l8 8-8 8" /></svg></a>
+          <div class="yard-controls">
+            <button type="button" class="rail-prev" aria-label="Previous work"><svg viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" /></svg></button>
+            <span class="scale-mark">013</span>
+            <button type="button" class="rail-next" aria-label="Next work"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="studio" id="studio" aria-labelledby="studio-title">
+        <div class="studio-heading">
+          <h2 id="studio-title" data-copy="studioTitle">Material intelligence,<br />exposed.</h2>
+          <span data-copy="location">Tashkent, Uzbekistan</span>
+        </div>
+        <div class="studio-statement">
+          <p data-copy="bioOne">RAW is a Tashkent studio working at the boundary between object, sculpture and architecture. Concrete is not treated as a neutral shell, but as a record of force: cast, broken, opened and made legible.</p>
+          <p data-copy="bioTwo">The studio’s objects hold opposing conditions in one form—weight and fragility, precision and rupture, mineral mass and living growth. Exposed reinforcement and controlled voids reveal what construction usually asks us not to see.</p>
+        </div>
+        <figure class="process-image">
+          <img src="/images/bench-detail.webp" alt="Close view of exposed reinforcement bending through a concrete bench" width="1600" height="1100" loading="lazy" />
+          <figcaption data-copy="processCaption">Structure remains visible. The break becomes part of the object.</figcaption>
+        </figure>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-intro">
+          <h2 id="contact-title" data-copy="contactTitle">Bring RAW<br />into a space.</h2>
+          <p data-copy="contactIntro">Tell us about the site, scale and intended use. The studio will reply with the questions needed to begin.</p>
+        </div>
+        <form class="enquiry-form" novalidate>
+          <label>
+            <span data-copy="fieldName">Name</span>
+            <input name="name" autocomplete="name" required />
+            <small class="field-error" data-copy="errorName">Enter your name.</small>
+          </label>
+          <label>
+            <span data-copy="fieldEmail">Email</span>
+            <input name="email" type="email" autocomplete="email" required />
+            <small class="field-error" data-copy="errorEmail">Enter a valid email address.</small>
+          </label>
+          <label class="full-field">
+            <span data-copy="fieldProject">Project</span>
+            <textarea name="project" rows="3" required data-copy-placeholder="projectPlaceholder" placeholder="Space, location, approximate scale and timing"></textarea>
+            <small class="field-error" data-copy="errorProject">Add a few details about the project.</small>
+          </label>
+          <button type="submit" class="send-action">
+            <span data-copy="send">Prepare enquiry</span>
+            <svg viewBox="0 0 36 20" aria-hidden="true"><path d="M1 10h32M25 2l8 8-8 8" /></svg>
+          </button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <footer class="site-footer">
+          <a class="instagram-link" href="https://www.instagram.com/raw_uz/" target="_blank" rel="noreferrer">Instagram <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" /></svg></a>
+          <span data-copy="emailPending">Studio email pending</span>
+          <span>© {new Date().getFullYear()} RAW</span>
+        </footer>
+      </section>
+    </main>
+
+    <dialog class="work-dialog">
+      <button type="button" class="dialog-close" aria-label="Close work detail">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" /></svg>
+      </button>
+      <div class="dialog-media"><img src="/images/rupture-light.webp" alt="Tall fractured concrete light with a warm illuminated cavity" /></div>
+      <div class="dialog-caption">
+        <span class="dialog-id"></span>
+        <h2 class="dialog-title"></h2>
+        <p data-copy="dialogNote">Object study. Final title, dimensions and availability to be confirmed by the studio.</p>
+      </div>
+    </dialog>
+
+    <script>
+      // @ts-nocheck -- DOM nodes are guaranteed by the static document above.
+      const copy = {
+        en: {
+          skip: 'Skip to work', navWork: 'Work', navStudio: 'Studio', navContact: 'Contact', railTitle: 'Inspection rail', railHint: 'Drag, scroll or use arrow keys to explore', worksAria: 'Selected works', headline: 'Concrete,<br>opened.', intro: 'RAW studies the forces usually hidden inside concrete—pressure, tension, fracture and light.', indexLabel: 'Specimen index', projectAction: 'Discuss a project', studioTitle: 'Material intelligence,<br>exposed.', location: 'Tashkent, Uzbekistan', bioOne: 'RAW is a Tashkent studio working at the boundary between object, sculpture and architecture. Concrete is not treated as a neutral shell, but as a record of force: cast, broken, opened and made legible.', bioTwo: 'The studio’s objects hold opposing conditions in one form—weight and fragility, precision and rupture, mineral mass and living growth. Exposed reinforcement and controlled voids reveal what construction usually asks us not to see.', processCaption: 'Structure remains visible. The break becomes part of the object.', contactTitle: 'Bring RAW<br>into a space.', contactIntro: 'Tell us about the site, scale and intended use. The studio will reply with the questions needed to begin.', fieldName: 'Name', fieldEmail: 'Email', fieldProject: 'Project', projectPlaceholder: 'Space, location, approximate scale and timing', errorName: 'Enter your name.', errorEmail: 'Enter a valid email address.', errorProject: 'Add a few details about the project.', send: 'Copy brief & open Instagram', sent: 'Project brief copied. Opening RAW on Instagram.', dialogNote: 'Object study. Final title, dimensions and availability to be confirmed by the studio.', emailPending: 'Studio email pending', previous: 'Previous work', next: 'Next work', close: 'Close work detail', viewSpecimen: 'View specimen', goSpecimen: 'Go to specimen', works: { fracture: 'Specimen 010', living: 'Specimen 011', surface: 'Specimen 012', light: 'Specimen 013', load: 'Specimen 014', vessel: 'Specimen 015' }, alts: ['Close view of fractured concrete and exposed reinforcement','Aloe growing from a square cast-concrete planter','Close view of concrete fracture and curved reinforcement','Tall fractured concrete light with a warm illuminated cavity','Concrete bench with its broken edge and reinforcement exposed','Cylindrical concrete vessel holding pale flowers']
+        },
+        ru: {
+          skip: 'Перейти к работам', navWork: 'Работы', navStudio: 'Студия', navContact: 'Контакты', railTitle: 'Линия исследования', railHint: 'Перетаскивайте, прокручивайте или используйте стрелки', worksAria: 'Избранные работы', headline: 'Бетон,<br>раскрытый.', intro: 'RAW исследует силы, обычно скрытые внутри бетона: давление, напряжение, излом и свет.', indexLabel: 'Индекс образцов', projectAction: 'Обсудить проект', studioTitle: 'Материал раскрывает<br>свою природу.', location: 'Ташкент, Узбекистан', bioOne: 'RAW — ташкентская студия, работающая на границе предметного дизайна, скульптуры и архитектуры. Бетон здесь не нейтральная оболочка, а запись силы: отлитая, разрушенная, открытая и прочитанная.', bioTwo: 'Объекты студии соединяют противоположности: вес и хрупкость, точность и разлом, минеральную массу и живой рост. Открытая арматура и контролируемые пустоты показывают то, что строительство обычно скрывает.', processCaption: 'Конструкция остаётся видимой. Разлом становится частью объекта.', contactTitle: 'Добавьте RAW<br>в пространство.', contactIntro: 'Расскажите о месте, масштабе и назначении. Студия ответит вопросами, необходимыми для начала работы.', fieldName: 'Имя', fieldEmail: 'Эл. почта', fieldProject: 'Проект', projectPlaceholder: 'Пространство, город, примерный масштаб и сроки', errorName: 'Укажите имя.', errorEmail: 'Укажите корректный адрес.', errorProject: 'Добавьте несколько деталей о проекте.', send: 'Скопировать и открыть Instagram', sent: 'Текст проекта скопирован. Открываем RAW в Instagram.', dialogNote: 'Исследование объекта. Название, размеры и доступность уточняются у студии.', emailPending: 'Почта студии появится позже', previous: 'Предыдущая работа', next: 'Следующая работа', close: 'Закрыть подробности', viewSpecimen: 'Открыть образец', goSpecimen: 'Перейти к образцу', works: { fracture: 'Образец 010', living: 'Образец 011', surface: 'Образец 012', light: 'Образец 013', load: 'Образец 014', vessel: 'Образец 015' }, alts: ['Крупный план разлома бетона и открытой арматуры','Алоэ в квадратном кашпо из литого бетона','Крупный план разлома бетона и изогнутой арматуры','Высокий бетонный светильник с тёплой подсветкой внутри разлома','Бетонная скамья с открытым краем и арматурой','Цилиндрическая бетонная ваза со светлыми цветами']
+        },
+        uz: {
+          skip: 'Ishlarga o‘tish', navWork: 'Ishlar', navStudio: 'Studiya', navContact: 'Aloqa', railTitle: 'Tadqiqot yo‘li', railHint: 'Suring, aylantiring yoki strelkalardan foydalaning', worksAria: 'Tanlangan ishlar', headline: 'Beton,<br>ochilgan.', intro: 'RAW beton ichida odatda yashirin qoladigan kuchlarni — bosim, taranglik, sinish va yorug‘likni o‘rganadi.', indexLabel: 'Namunalar indeksi', projectAction: 'Loyihani muhokama qilish', studioTitle: 'Material tafakkuri,<br>ochiq holda.', location: 'Toshkent, O‘zbekiston', bioOne: 'RAW — obyekt, haykal va me’morchilik chegarasida ishlaydigan Toshkent studiyasi. Beton neytral qobiq emas, balki kuch yozuvi sifatida ko‘riladi: quyilgan, singan, ochilgan va o‘qiladigan.', bioTwo: 'Studiya obyektlari qarama-qarshi holatlarni bir shaklda ushlab turadi: og‘irlik va noziklik, aniqlik va sinish, mineral massa va tirik o‘sish. Ochiq armatura hamda boshqarilgan bo‘shliqlar qurilish odatda yashiradigan narsani ko‘rsatadi.', processCaption: 'Konstruksiya ko‘rinib turadi. Sinish obyektning bir qismiga aylanadi.', contactTitle: 'RAW’ni makonga<br>olib kiring.', contactIntro: 'Joy, ko‘lam va foydalanish maqsadi haqida yozing. Studiya ishni boshlash uchun kerakli savollar bilan javob beradi.', fieldName: 'Ism', fieldEmail: 'Elektron pochta', fieldProject: 'Loyiha', projectPlaceholder: 'Makon, joylashuv, taxminiy ko‘lam va muddat', errorName: 'Ismingizni kiriting.', errorEmail: 'To‘g‘ri elektron pochta manzilini kiriting.', errorProject: 'Loyiha haqida bir necha tafsilot yozing.', send: 'Nusxalash va Instagramni ochish', sent: 'Loyiha matni nusxalandi. RAW Instagram sahifasi ochilmoqda.', dialogNote: 'Obyekt tadqiqoti. Yakuniy nom, o‘lchamlar va mavjudlik studiya bilan aniqlashtiriladi.', emailPending: 'Studiya pochtasi keyinroq qo‘shiladi', previous: 'Oldingi ish', next: 'Keyingi ish', close: 'Ish tafsilotlarini yopish', viewSpecimen: 'Namunani ochish', goSpecimen: 'Namunaga o‘tish', works: { fracture: 'Namuna 010', living: 'Namuna 011', surface: 'Namuna 012', light: 'Namuna 013', load: 'Namuna 014', vessel: 'Namuna 015' }, alts: ['Singan beton va ochiq armaturaning yaqin ko‘rinishi','Quyma beton kvadrat tuvakdagi aloe','Beton sinig‘i va egilgan armaturaning yaqin ko‘rinishi','Iliq yoritilgan yoriqli baland beton chiroq','Cheti singan va armaturasi ochiq beton o‘rindiq','Oq gullar solingan silindrsimon beton idish']
+        }
+      };
+
+      let currentLang = 'ru';
+      const setLanguage = (lang) => {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-copy]').forEach((el) => {
+          const key = el.getAttribute('data-copy');
+          if (key && copy[lang][key]) el.innerHTML = copy[lang][key];
+        });
+        document.querySelectorAll('[data-copy-placeholder]').forEach((el) => {
+          const key = el.getAttribute('data-copy-placeholder');
+          if (key && copy[lang][key]) el.setAttribute('placeholder', copy[lang][key]);
+        });
+        document.querySelectorAll('[data-work-key]').forEach((el) => {
+          const key = el.getAttribute('data-work-key');
+          if (key) el.textContent = copy[lang].works[key];
+        });
+        const localized = copy[lang];
+        const landmarkLabels = {
+          en: ['RAW home', 'Primary navigation', 'Language', 'Close view of exposed reinforcement bending through a concrete bench'],
+          ru: ['RAW — главная', 'Основная навигация', 'Язык', 'Крупный план открытой арматуры в разломе бетонной скамьи'],
+          uz: ['RAW bosh sahifa', 'Asosiy navigatsiya', 'Til', 'Beton o‘rindiq sinig‘idagi ochiq armaturaning yaqin ko‘rinishi']
+        }[lang];
+        document.querySelector('.brand')?.setAttribute('aria-label', landmarkLabels[0]);
+        document.querySelector('.primary-nav')?.setAttribute('aria-label', landmarkLabels[1]);
+        document.querySelector('.languages')?.setAttribute('aria-label', landmarkLabels[2]);
+        document.querySelector('.process-image img')?.setAttribute('alt', landmarkLabels[3]);
+        document.querySelector('[data-copy-aria]')?.setAttribute('aria-label', localized.worksAria);
+        document.querySelector('.rail-prev')?.setAttribute('aria-label', localized.previous);
+        document.querySelector('.rail-next')?.setAttribute('aria-label', localized.next);
+        document.querySelector('.dialog-close')?.setAttribute('aria-label', localized.close);
+        document.querySelectorAll('.work-open').forEach((button) => {
+          const index = Number(button.getAttribute('data-index'));
+          button.setAttribute('aria-label', `${localized.viewSpecimen} ${String(10 + index).padStart(3, '0')}`);
+          button.querySelector('img').alt = localized.alts[index];
+        });
+        document.querySelectorAll('.index-item').forEach((button, index) => button.setAttribute('aria-label', `${localized.goSpecimen} ${String(10 + index).padStart(3, '0')}`));
+        document.querySelectorAll('[data-lang]').forEach((button) => {
+          const active = button.getAttribute('data-lang') === lang;
+          button.classList.toggle('is-active', active);
+          button.setAttribute('aria-pressed', String(active));
+        });
+        localStorage.setItem('raw-language', lang);
+      };
+
+      document.querySelectorAll('[data-lang]').forEach((button) => button.addEventListener('click', () => setLanguage(button.getAttribute('data-lang'))));
+      const requestedLang = new URLSearchParams(window.location.search).get('lang');
+      setLanguage(['en', 'ru', 'uz'].includes(requestedLang) ? requestedLang : (localStorage.getItem('raw-language') || 'ru'));
+
+      const yard = document.querySelector('.yard');
+      const stage = document.querySelector('.yard-stage');
+      const indexEls = [...document.querySelectorAll('.index-item')];
+      const yardWorks = [...document.querySelectorAll('.yard-work:not(.wide)')];
+      const workKeys = ['fracture', 'living', 'surface', 'light', 'load', 'vessel'];
+      const workImages = ['/images/fracture-detail.webp', '/images/living-cast.webp', '/images/surface-study.webp', '/images/rupture-light-cutout.png', '/images/load-study.webp', '/images/vessel.webp'];
+      const workCount = workKeys.length;
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      let activeIndex = 3;
+
+      const settleYard = () => stage.style.setProperty('--drift', `${(activeIndex - 3) * 54}px`);
+      const activate = (index) => {
+        activeIndex = (index + workCount) % workCount;
+        indexEls.forEach((el, i) => {
+          el.classList.toggle('is-active', i === activeIndex);
+          el.setAttribute('aria-current', i === activeIndex ? 'true' : 'false');
+        });
+        document.querySelector('.scale-mark').textContent = String(10 + activeIndex).padStart(3, '0');
+        const visible = [activeIndex, (activeIndex + workCount - 1) % workCount];
+        yardWorks.forEach((button, slot) => {
+          const workIndex = visible[slot];
+          const image = button.querySelector('img');
+          button.setAttribute('data-index', String(workIndex));
+          image.src = workImages[workIndex];
+          if (workIndex === 3) image.setAttribute('data-full', '/images/rupture-light.webp');
+          else image.removeAttribute('data-full');
+          image.alt = copy[currentLang].alts[workIndex];
+          button.querySelector('span').textContent = String(10 + workIndex).padStart(3, '0');
+          button.setAttribute('aria-label', `${copy[currentLang].viewSpecimen} ${String(10 + workIndex).padStart(3, '0')}`);
+        });
+        settleYard();
+        yard.classList.remove('is-pulsing');
+        requestAnimationFrame(() => yard.classList.add('is-pulsing'));
+      };
+
+      document.querySelector('.rail-prev')?.addEventListener('click', () => activate(activeIndex - 1));
+      document.querySelector('.rail-next')?.addEventListener('click', () => activate(activeIndex + 1));
+      indexEls.forEach((el) => el.addEventListener('click', () => activate(Number(el.getAttribute('data-go')))));
+      stage.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowLeft') { event.preventDefault(); activate(activeIndex - 1); }
+        if (event.key === 'ArrowRight') { event.preventDefault(); activate(activeIndex + 1); }
+      });
+
+      let pointerStart = null;
+      stage.addEventListener('pointerdown', (event) => {
+        if (event.target.closest('button, a')) return;
+        pointerStart = event.clientX;
+        stage.setPointerCapture(event.pointerId);
+      });
+      stage.addEventListener('pointerup', (event) => {
+        if (pointerStart !== null && Math.abs(event.clientX - pointerStart) > 44) activate(activeIndex + (event.clientX < pointerStart ? 1 : -1));
+        pointerStart = null;
+      });
+      if (!reducedMotion.matches) {
+        stage.addEventListener('pointermove', (event) => {
+          if (event.pointerType === 'touch') return;
+          const position = (event.clientX / window.innerWidth) * 2 - 1;
+          stage.style.setProperty('--drift', `${(activeIndex - 3) * 54 + position * 34}px`);
+        });
+        stage.addEventListener('pointerleave', settleYard);
+      }
+      requestAnimationFrame(() => {
+        document.body.classList.add('motion-ready');
+        yard.classList.add('is-open');
+        activate(activeIndex);
+      });
+
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => entry.target.classList.toggle('in-view', entry.isIntersecting));
+      }, { threshold: .16 });
+      document.querySelectorAll('.studio, .process-image, .contact').forEach((section) => revealObserver.observe(section));
+
+      const dialog = document.querySelector('.work-dialog');
+      document.querySelectorAll('.work-open').forEach((button) => button.addEventListener('click', () => {
+        const index = Number(button.getAttribute('data-index'));
+        const source = button.querySelector('img');
+        dialog.querySelector('.dialog-media img').src = source.dataset.full || source.src;
+        dialog.querySelector('.dialog-media img').alt = source.alt;
+        dialog.querySelector('.dialog-id').textContent = String(10 + index).padStart(3, '0');
+        dialog.querySelector('.dialog-title').textContent = copy[currentLang].works[workKeys[index]];
+        dialog.showModal();
+      }));
+      document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+
+      const form = document.querySelector('.enquiry-form');
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const invalid = [...form.elements].filter((el) => el.matches?.('input, textarea') && !el.checkValidity());
+        form.querySelectorAll('label').forEach((label) => label.classList.remove('has-error'));
+        invalid.forEach((field) => field.closest('label').classList.add('has-error'));
+        if (invalid.length) { invalid[0].focus(); return; }
+        const data = new FormData(form);
+        form.querySelector('.form-status').textContent = copy[currentLang].sent;
+        const brief = `RAW project enquiry\n\n${data.get('project')}\n\n${data.get('name')}\n${data.get('email')}`;
+        navigator.clipboard?.writeText(brief);
+        window.open('https://www.instagram.com/raw_uz/', '_blank', 'noopener,noreferrer');
+      });
+    </script>
+  </body>
+</html>

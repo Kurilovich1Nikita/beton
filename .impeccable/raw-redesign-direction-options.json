@@ -1,0 +1,76 @@
+{
+  "title": "Choose RAW’s kinetic redesign",
+  "question": "Each direction preserves RAW’s mineral darkness and exposed structure, but gives motion a different physical source.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Kinetic Formwork",
+      "kicker": "PROPOSED REDESIGN",
+      "lineage": "sliding casting shutters, clamps, release oil and the reveal after a form is struck",
+      "thesis": "The site is a form under pressure: planes clamp around each object, then pull apart to reveal fracture, light and the next action.",
+      "palette": ["#10110F", "#C9C7BD", "#51524D", "#C57C31"],
+      "materials": ["blackened shutter steel", "wet concrete", "release marks", "amber inspection light"],
+      "viewport": "Two monumental shutter planes part on entry, revealing a near-life-size RAW object while Russian navigation rides the moving clamp edges.",
+      "risk": "The choreography must remain fast and reversible; slow cinematic panels would obstruct exploration.",
+      "sketch": ".impeccable/sketches-redesign/kinetic-formwork.webp"
+    },
+    {
+      "id": "challenger-miura",
+      "label": "Deployable Mass",
+      "kicker": "ALTERNATE",
+      "lineage": "Miura-fold deployment and linked mountain/valley creases",
+      "thesis": "A compact mineral packet unfolds into the full portfolio, with every section moving because the others move.",
+      "palette": ["#E0DED5", "#151614", "#9AA4A7", "#C69238"],
+      "materials": ["matte mineral sheet", "scored creases", "steel-blue valleys", "gold release edge"],
+      "viewport": "The first object begins compressed at center and deploys through linked diagonal folds into work, studio and enquiry.",
+      "risk": "Motion identification is excellent, but paper-like folding can weaken the perceived mass of concrete.",
+      "case": "Strong motion clarity, moderate material identification: the linked system is memorable but makes RAW feel lighter than its work.",
+      "sketch": ".impeccable/sketches-redesign/deployable-mass.webp",
+      "hero": "https://impeccable.style/worlds/cards/paper-folds-pleats-deployable-miura-orbit-sheet-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/paper-folds-pleats-deployable-miura-orbit-sheet.webp"
+    },
+    {
+      "id": "challenger-rhythm",
+      "label": "Load Sequence",
+      "kicker": "ALTERNATE",
+      "lineage": "sixteen-step rhythm machines and a running chase light",
+      "thesis": "RAW’s works become a sequence of forces; each step activates mass, rebar, break, light and living form in a repeating material rhythm.",
+      "palette": ["#141513", "#B9B8B1", "#9B4A30", "#C67E32"],
+      "materials": ["charcoal instrument panel", "silkscreen labels", "lit step keys", "segmented readout"],
+      "viewport": "A single unbroken specimen row pulses beneath a monumental object as a chase light moves through the making sequence.",
+      "risk": "The interaction is immediate, but instrument controls can make the portfolio feel like a product interface rather than a studio experience.",
+      "case": "High interaction clarity, weaker audience identification: it creates pulse but shifts attention from objects to controls.",
+      "sketch": ".impeccable/sketches-redesign/load-sequence.webp",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-drum-machine-step-row-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/signals-instruments-drum-machine-step-row.webp"
+    },
+    {
+      "id": "challenger-rietveld",
+      "label": "Operated Space",
+      "kicker": "ALTERNATE",
+      "lineage": "Rietveld sliding planes and rooms reconfigured by visible joints",
+      "thesis": "The portfolio is one continuous studio partitioned by sliding planes; navigation physically recomposes the space around each object.",
+      "palette": ["#D6D4CC", "#171816", "#5D5E59", "#C77930"],
+      "materials": ["mineral planes", "black structural joints", "moving amber edges", "open room"],
+      "viewport": "A concrete object anchors the center while black and mineral planes slide into Russian work, studio and contact configurations.",
+      "risk": "It fuses cleanly, but primary-color modernist associations must be suppressed to keep RAW’s own material identity dominant.",
+      "case": "High clarity and identification after fusion: moving planes suit architecture clients, though Kinetic Formwork is more specific to RAW’s making process.",
+      "sketch": ".impeccable/sketches-redesign/operated-space.webp",
+      "hero": "https://impeccable.style/worlds/cards/design-canon-rietveld-sliding-house-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/design-canon-rietveld-sliding-house.webp"
+    }
+  ],
+  "reroll": true,
+  "canon": true,
+  "canonCard": {
+    "label": "Animated Gallery",
+    "lineage": "contemporary studio portfolio with refined scroll reveals",
+    "thesis": "Keep the existing gallery structure and add polished fades, parallax, image scaling and page transitions.",
+    "palette": ["#111210", "#D1D0C9", "#777871", "#C78435"],
+    "materials": ["full-bleed photography", "quiet dark field", "subtle transition layers"],
+    "viewport": "The current specimen rail returns with smoother motion, Russian-first copy and restrained scroll choreography.",
+    "risk": "Clear and familiar, but motion remains polish instead of becoming RAW’s new organizing idea.",
+    "sketch": ".impeccable/sketches-redesign/animated-gallery.webp"
+  },
+  "steer": true
+}

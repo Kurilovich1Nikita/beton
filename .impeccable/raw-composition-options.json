@@ -1,0 +1,45 @@
+{
+  "title": "Choose RAW’s opening composition",
+  "question": "The Fracture Atlas world is fixed. Choose the structure that should carry the landing page, or use the steer field to combine specific parts.",
+  "options": [
+    {
+      "id": "split-core",
+      "label": "Split Core",
+      "kicker": "COMPOSITION A",
+      "lineage": "monumental specimen section",
+      "thesis": "The opening is one enormous fractured section, with the enquiry route living inside its illuminated seam.",
+      "palette": ["#171715", "#D2D0C8", "#8A8A84", "#C68037"],
+      "materials": ["macro aggregate", "graphite notation", "oxidized rebar", "amber aperture"],
+      "viewport": "An asymmetric split: identity and introduction in a black measurement margin, concrete fracture occupying two-thirds, project index beginning below.",
+      "risk": "The opening is extremely focused; the second fold must quickly prove range beyond the hero object.",
+      "sketch": ".impeccable/mocks/split-core.webp"
+    },
+    {
+      "id": "specimen-rail",
+      "label": "Specimen Rail",
+      "kicker": "COMPOSITION B",
+      "lineage": "core-sample archive and sliding inspection table",
+      "thesis": "Works pass across a fixed inspection rail, turning browsing into a sequence of material encounters.",
+      "palette": ["#171715", "#D2D0C8", "#8A8A84", "#C68037"],
+      "materials": ["matte field", "raking light", "index marks", "fracture windows"],
+      "viewport": "A tall central object interrupts a horizontal rail of detail frames; a compact index and project contact cue anchor opposite corners.",
+      "risk": "The browsing mechanism is rich, but it needs a clear non-drag fallback and careful mobile sequencing.",
+      "sketch": ".impeccable/mocks/specimen-rail.webp"
+    },
+    {
+      "id": "fault-line",
+      "label": "Fault Line",
+      "kicker": "COMPOSITION C",
+      "lineage": "geological section and architectural cutaway",
+      "thesis": "A continuous diagonal rupture becomes navigation, image mask, reading order, and the path from work to enquiry.",
+      "palette": ["#171715", "#D2D0C8", "#8A8A84", "#C68037"],
+      "materials": ["concrete strata", "section hatching", "steel trace", "warm subsurface light"],
+      "viewport": "A diagonal seam crosses a full-bleed object field, exposing project fragments and carrying the visitor into a visible second section.",
+      "risk": "The signature geometry is memorable but must adapt without making mobile reading order feel arbitrary.",
+      "sketch": ".impeccable/mocks/fault-line.webp"
+    }
+  ],
+  "reroll": false,
+  "canon": false,
+  "steer": true
+}

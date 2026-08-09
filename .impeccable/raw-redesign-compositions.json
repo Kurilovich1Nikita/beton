@@ -1,0 +1,45 @@
+{
+  "title": "Choose the Kinetic Formwork composition",
+  "question": "The visual world is fixed. Choose how the moving shutters should organize RAW’s first viewport and project journey.",
+  "options": [
+    {
+      "id": "parting-form",
+      "label": "Parting Form",
+      "kicker": "COMPOSITION A",
+      "lineage": "paired casting shutters opening from a central seam",
+      "thesis": "Two monumental planes part around one object; every navigation choice reclamps them around the next work.",
+      "palette": ["#10110F", "#C9C7BD", "#51524D", "#C57C31"],
+      "materials": ["blackened shutter steel", "concrete", "clamp rails", "amber seam"],
+      "viewport": "Russian statement and project controls occupy the outer shutter faces; the selected object stands in the opening seam with the next section visible below.",
+      "risk": "The central choreography is powerful but must leave enough object visible before interaction.",
+      "sketch": ".impeccable/mocks-redesign/parting-form.webp"
+    },
+    {
+      "id": "vertical-strike",
+      "label": "Vertical Strike",
+      "kicker": "COMPOSITION B",
+      "lineage": "formwork panels lifted and struck from a fresh cast",
+      "thesis": "A vertical shutter rises through the viewport, progressively exposing work, studio process, and project contact beneath it.",
+      "palette": ["#10110F", "#C9C7BD", "#51524D", "#C57C31"],
+      "materials": ["lifting eyes", "wet cast face", "steel guide tracks", "inspection light"],
+      "viewport": "A full-width shutter is caught halfway upward; the concrete light and Russian headline emerge below while project thumbnails hang from its lower edge.",
+      "risk": "Vertical travel naturally serves scrolling, but excessive curtain-like motion would feel theatrical rather than structural.",
+      "sketch": ".impeccable/mocks-redesign/vertical-strike.webp"
+    },
+    {
+      "id": "shutter-yard",
+      "label": "Shutter Yard",
+      "kicker": "COMPOSITION C",
+      "lineage": "stacked form panels moving laterally through a fabrication yard",
+      "thesis": "Works inhabit parallel moving lanes; changing speed and overlap creates depth while one stationary amber datum keeps orientation.",
+      "palette": ["#10110F", "#C9C7BD", "#51524D", "#C57C31"],
+      "materials": ["stacked plates", "gantry rails", "release residue", "fixed datum light"],
+      "viewport": "Three offset horizontal lanes carry object scales, detail crops, Russian studio text and a fixed project-enquiry datum.",
+      "risk": "The motion system is richest, but parallel lanes need disciplined pacing to avoid visual noise.",
+      "sketch": ".impeccable/mocks-redesign/shutter-yard.webp"
+    }
+  ],
+  "reroll": false,
+  "canon": false,
+  "steer": true
+}
